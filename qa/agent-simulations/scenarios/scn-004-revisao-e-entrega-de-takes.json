@@ -1,0 +1,33 @@
+{
+  "id": "SCN-004",
+  "name": "Revisão e entrega de takes",
+  "persona_id": "post_production_editor",
+  "target": "FastAPI 0.3.0 canonical",
+  "goal": "Rastrear job, arquivo de mídia, status de revisão e entrega.",
+  "preconditions": [
+    "fixture de geração concluída via mock",
+    "asset sintético armazenado"
+  ],
+  "steps": [
+    "abrir fila",
+    "abrir biblioteca",
+    "verificar metadados e origem",
+    "distinguir candidato de aprovado",
+    "exportar ou baixar arquivo de teste"
+  ],
+  "acceptance_criteria": [
+    "arquivo é persistido antes do status completed",
+    "histórico identifica provedor e versão",
+    "download respeita autenticação e ownership",
+    "take candidato não vira aprovado automaticamente"
+  ],
+  "known_gap": [
+    "timeline de edição e pacote de entrega profissional ainda não estão implementados"
+  ],
+  "paid_execution_allowed": false,
+  "required_evidence": [
+    "asset ID",
+    "metadados",
+    "resultado do download autenticado"
+  ]
+}

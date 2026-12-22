@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "lysglu-studio": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["services/mcp/server.py"],
+      "cwd": "${CLAUDE_PROJECT_DIR}",
+      "env": {
+        "STUDIO_API_URL": "http://localhost:8000/api"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "SCN-005",
+  "name": "Controle de orçamento e aprovação humana",
+  "persona_id": "studio_producer",
+  "target": "FastAPI 0.3.0 canonical",
+  "goal": "Verificar o gate de cotação, aprovação exata, submit único e reconciliação de falha.",
+  "preconditions": [
+    "provider mock",
+    "usuário humano de teste",
+    "PAT de agente de teste"
+  ],
+  "steps": [
+    "solicitar cotação",
+    "tentar aprovar com PAT e confirmar rejeição",
+    "aprovar quote exata com sessão humana",
+    "submeter uma vez",
+    "simular timeout após POST",
+    "verificar submission_unknown e reconciliação"
+  ],
+  "acceptance_criteria": [
+    "PAT nunca aprova custos",
+    "hash e expiração da quote são verificados",
+    "não há submit duplicado",
+    "timeout não inicia retry cego",
+    "auditoria não contém segredo"
+  ],
+  "known_gap": [
+    "limites de gasto por usuário/projeto e painéis completos de custo são evolução de segurança"
+  ],
+  "paid_execution_allowed": false,
+  "required_evidence": [
+    "IDs de quote/job mock",
+    "eventos de auditoria redigidos",
+    "resultados de segurança"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "SCN-007",
+  "name": "Operação técnica e recuperação de falhas",
+  "persona_id": "technical_operator",
+  "target": "FastAPI 0.3.0 canonical + mocked provider",
+  "goal": "Diagnosticar falha sem perda de estado, segredos ou cobranças duplicadas.",
+  "preconditions": [
+    "Docker/staging ou test doubles",
+    "provider mock com timeout e rate-limit configuráveis"
+  ],
+  "steps": [
+    "verificar health",
+    "simular provider timeout",
+    "consultar job status",
+    "reconciliar submission_unknown",
+    "simular storage failure",
+    "verificar logs e audit"
+  ],
+  "acceptance_criteria": [
+    "falhas têm códigos e mensagens acionáveis",
+    "credenciais não aparecem em logs",
+    "submission_unknown é reconciliável",
+    "storage failure não marca asset completed",
+    "retry é idempotente ou exige decisão explícita"
+  ],
+  "known_gap": [
+    "observabilidade centralizada, alertas, SLO e runbooks de incidente ainda são pendentes"
+  ],
+  "paid_execution_allowed": false,
+  "required_evidence": [
+    "logs redigidos",
+    "IDs de job",
+    "estados antes/depois",
+    "resultado de testes"
+  ]
+}

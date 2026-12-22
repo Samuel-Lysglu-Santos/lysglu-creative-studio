@@ -1,0 +1,7 @@
+{
+  "target_runtime_ms": 90000,
+  "scenes": [
+    {"scene_id":"scene-001","runtime_ms":45000,"entry_state":{"samuel":"alone","rose":"attached"},"exit_state":{"samuel":"tense","rose":"touched"},"depends_on":[]},
+    {"scene_id":"scene-002","runtime_ms":45000,"entry_state":{"samuel":"tense","rose":"touched"},"exit_state":{"samuel":"confronting","rose":"fallen"},"depends_on":["scene-001"]}
+  ]
+}

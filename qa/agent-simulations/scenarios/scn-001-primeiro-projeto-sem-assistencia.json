@@ -1,0 +1,34 @@
+{
+  "id": "SCN-001",
+  "name": "Primeiro projeto sem assistência",
+  "persona_id": "first_time_creator",
+  "target": "FastAPI 0.3.0 canonical",
+  "goal": "Concluir primeiro projeto e cena sem gerar custos.",
+  "preconditions": [
+    "ambiente local de teste ativo",
+    "banco limpo ou tenant isolado",
+    "provedor não configurado"
+  ],
+  "steps": [
+    "registrar usuário sintético",
+    "criar projeto",
+    "criar cena",
+    "abrir criação de vídeo",
+    "solicitar quote de teste ou inspecionar estado não conectado"
+  ],
+  "acceptance_criteria": [
+    "projeto e cena aparecem após recarregar",
+    "erros são compreensíveis",
+    "provedor não conectado é claramente indicado",
+    "nenhum job pago é submetido"
+  ],
+  "known_gap": [
+    "onboarding guiado e contextual ainda é limitado"
+  ],
+  "paid_execution_allowed": false,
+  "required_evidence": [
+    "captura de tela",
+    "IDs de projeto e cena de teste",
+    "resultado dos requests"
+  ]
+}

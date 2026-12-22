@@ -1,0 +1,23 @@
+{
+  "finding_id": "SIM-YYYYMMDD-001",
+  "scenario_id": "SCN-001",
+  "persona_id": "first_time_creator",
+  "severity": "P2",
+  "title": "Título curto e observável",
+  "steps_to_reproduce": [
+    "Passo 1",
+    "Passo 2"
+  ],
+  "expected": "Comportamento esperado",
+  "observed": "Comportamento observado",
+  "evidence": [
+    "screenshot: caminho-ou-url",
+    "log: trecho-redigido"
+  ],
+  "impact": "Impacto para a tarefa e usuário",
+  "suggested_fix": "Correção proposta sem prescrever além da evidência",
+  "acceptance_criteria": [
+    "Critério testável"
+  ],
+  "classification": "confirmed_bug"
+}

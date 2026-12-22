@@ -1,0 +1,6 @@
+[mcp_servers.lysglu-anime-studio]
+command = "node"
+args = ["mcp/server.mjs"]
+
+[mcp_servers.lysglu-anime-studio.env]
+STUDIO_DB = "./studio.db"

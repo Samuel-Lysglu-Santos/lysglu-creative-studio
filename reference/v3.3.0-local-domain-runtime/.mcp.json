@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "lysglu-anime-studio": {
+      "command": "node",
+      "args": ["mcp/server.mjs"],
+      "env": {
+        "STUDIO_DB": "./studio.db"
+      }
+    }
+  }
+}

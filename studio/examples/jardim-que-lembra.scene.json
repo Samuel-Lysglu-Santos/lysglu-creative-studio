@@ -1,0 +1,204 @@
+{
+  "scene_id": "scene-001",
+  "title": "O Jardim que Lembra",
+  "premise": "Samuel retorna ao jardim carregando uma lembrança acolhedora. Duas batidas familiares quebram o silêncio e revelam uma presença desconhecida sob o arco, sem mostrar seu rosto.",
+  "runtime_seconds": 45,
+  "source_duration_seconds": 45,
+  "production": {
+    "provider_id": "higgsfield-reference",
+    "model_id": "animation_studio_video",
+    "resolution": "480p",
+    "fps": 24,
+    "aspect_ratio": "16:9",
+    "genre": "thriller",
+    "palette": "mystery",
+    "tempo": "one_take",
+    "native_audio": true,
+    "language": "none"
+  },
+  "characters": [
+    {
+      "asset_id": "char-samuel",
+      "name": "Samuel",
+      "state": "dark-haired young man in dark coat; tired alert eyes; walks alone; left hand touches the rose; right hand remains free",
+      "look_id": "default",
+      "notes": "Use supplied/approved Samuel references if present; do not invent additional identity details."
+    },
+    {
+      "asset_id": "char-antagonist-unknown",
+      "name": "Antagonista misterioso",
+      "state": "distant human silhouette under the arch; face and identity concealed",
+      "look_id": "silhouette-only",
+      "notes": "Do not reveal face, costume details, identity or backstory."
+    }
+  ],
+  "location": {
+    "asset_id": "loc-rose-garden",
+    "name": "Jardim de Rosas",
+    "time_of_day": "twilight",
+    "weather": "soft breeze",
+    "anchors": [
+      "narrow stone path",
+      "dense crimson roses",
+      "aged wooden gate",
+      "distant stone arch"
+    ]
+  },
+  "props": [
+    {
+      "asset_id": "prop-crimson-rose",
+      "name": "Rosa vermelha",
+      "state": "attached to bush; one petal detaches near the ending"
+    },
+    {
+      "asset_id": "prop-wooden-gate",
+      "name": "Portão de madeira",
+      "state": "two gentle knocks are heard from its direction"
+    }
+  ],
+  "camera_plan": {
+    "take_type": "one_take",
+    "primary_move": "Slow forward dolly behind Samuel, gradually arcing around his right shoulder into a close three-quarter profile.",
+    "purpose": "Move the viewer from shared memory into Samuel's discovery without a cut.",
+    "axis": "Keep the stone path, wooden gate and distant arch geographically fixed; keep the hidden silhouette framed over Samuel's shoulder.",
+    "fps_note": "24 fps; restrained movement and held details."
+  },
+  "beats": [
+    {
+      "start_seconds": 0,
+      "end_seconds": 10,
+      "shot_size": "wide rear view",
+      "camera_note": "Plano aberto traseiro · dolly-in lento",
+      "action": "Samuel walks slowly along the stone path toward the old gate. Petals move gently across the foreground.",
+      "dialogue": [],
+      "sound_cues": [
+        "faint birds",
+        "soft leaves",
+        "gravel footsteps"
+      ],
+      "continuity_handoff": "Samuel reaches the rose with left hand; right hand free.",
+      "title": "A chegada"
+    },
+    {
+      "start_seconds": 10,
+      "end_seconds": 18,
+      "shot_size": "medium close while preserving hand and flower in frame",
+      "camera_note": "Aproximação · arco inicia pelo ombro direito",
+      "action": "Samuel brushes a crimson rose with his left hand. A thorn catches his skin and he pauses. Two gentle knocks sound from the gate.",
+      "dialogue": [],
+      "sound_cues": [
+        "fingertips brush petals",
+        "two distinct wooden knocks"
+      ],
+      "continuity_handoff": "Left hand pauses beside the rose; Samuel's gaze turns toward the gate.",
+      "title": "A lembrança"
+    },
+    {
+      "start_seconds": 18,
+      "end_seconds": 28,
+      "shot_size": "over-shoulder medium",
+      "camera_note": "Over-shoulder · movimento contínuo",
+      "action": "Samuel turns his eyes first, then his head, toward the sound. A distant, partially obscured silhouette becomes visible beneath the arch.",
+      "dialogue": [],
+      "sound_cues": [
+        "garden ambience thins",
+        "subtle low atmospheric rumble"
+      ],
+      "continuity_handoff": "Silhouette remains distant and face-hidden.",
+      "title": "A presença"
+    },
+    {
+      "start_seconds": 28,
+      "end_seconds": 38,
+      "shot_size": "close three-quarter profile with deep background",
+      "camera_note": "Completa o arco · perfil em três quartos",
+      "action": "Samuel takes one cautious step and stops. His shoulders tighten and his left hand closes slowly. The silhouette remains still.",
+      "dialogue": [],
+      "sound_cues": [
+        "second pair of knocks from deeper garden",
+        "petal movement",
+        "ambience fades toward silence"
+      ],
+      "continuity_handoff": "Samuel is tense; figure remains unidentified; one red petal is loose.",
+      "title": "O silêncio"
+    },
+    {
+      "start_seconds": 38,
+      "end_seconds": 45,
+      "shot_size": "close three-quarter profile",
+      "camera_note": "Câmera estabiliza · final hold",
+      "action": "Samuel raises his gaze toward the presence. A single petal drifts between him and the arch. Hold the final composition for two seconds.",
+      "dialogue": [],
+      "sound_cues": [
+        "petal passing foreground",
+        "near silence for final hold"
+      ],
+      "continuity_handoff": "End on Samuel's tense eye, crimson rose and distant silhouette aligned in depth.",
+      "title": "O encontro"
+    }
+  ],
+  "sound_plan": {
+    "dialogue": [],
+    "ambience": [
+      "faint birds at opening",
+      "soft leaves and wind at dusk",
+      "ambience narrows and fades after first knocks"
+    ],
+    "foley": [
+      "gravel footsteps",
+      "fingertips brushing petals",
+      "two gentle knocks on old wood"
+    ],
+    "effects": [
+      "subtle low atmospheric rumble as the silhouette appears",
+      "single soft thorn snap, optional"
+    ],
+    "music": [],
+    "silence": [
+      "thin the ambience after the knocks",
+      "hold near silence for the final two seconds"
+    ]
+  },
+  "final_frame": {
+    "description": "Samuel's tense eye in sharp three-quarter profile, crimson rose beside his cheek, unidentified silhouette beneath the distant stone arch; one red petal hangs between foreground and background.",
+    "hold_seconds": 2
+  },
+  "continuity": {
+    "entry_state": {
+      "samuel": "alone, walking toward the gate",
+      "left_hand": "free",
+      "antagonist": "not yet visible",
+      "garden": "warm amber details in cool twilight"
+    },
+    "exit_state": {
+      "samuel": "stopped, tense, gaze fixed on presence",
+      "left_hand": "closed slowly after touching rose",
+      "antagonist": "distant silhouette, face concealed",
+      "petal": "one detached petal in foreground"
+    },
+    "dependencies": []
+  },
+  "quote": {
+    "status": "quoted",
+    "quote_id": "quote:9Kjjnpry8gCOjbyyfK32mw",
+    "credits": 45,
+    "quoted_at": "2026-12-21",
+    "parameter_hash": "reference-only; re-quote with live provider before submit",
+    "source": "live_higgsfield_quote",
+    "note": "Cotação retornada pelo provedor nesta conversa; cotação deve ser renovada antes de um envio futuro se expirar ou os parâmetros mudarem."
+  },
+  "approval": {
+    "status": "approved",
+    "approved_quote_id": "quote:9Kjjnpry8gCOjbyyfK32mw",
+    "approved_credits": 45,
+    "approved_scope": "One 45-second version, 480p, 24 fps, 16:9, one continuous take; antagonist remains an unidentified silhouette.",
+    "approved_at": "2026-12-21"
+  },
+  "generation": {
+    "status": "blocked",
+    "job_id": "",
+    "actual_credits": 0,
+    "output_uri": "",
+    "blocked_reason": "Insufficient credits in the connected free workspace; no job was submitted."
+  }
+}

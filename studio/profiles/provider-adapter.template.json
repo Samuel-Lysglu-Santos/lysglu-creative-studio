@@ -1,0 +1,35 @@
+{
+  "provider_id": "replace_me",
+  "provider_name": "Provider display name",
+  "adapter_version": "0.1.0",
+  "capabilities": {
+    "output_types": ["image", "video", "audio"],
+    "video": {
+      "min_duration_seconds": 1,
+      "max_duration_seconds": 30,
+      "aspect_ratios": [],
+      "resolutions": [],
+      "frame_rates": [],
+      "native_audio": false,
+      "dialogue_languages": [],
+      "reference_image_limit": 0,
+      "supports_start_frame": false,
+      "supports_end_frame": false
+    },
+    "image": {"resolutions": [], "reference_image_limit": 0},
+    "audio": {"speech": false, "music": false, "stems": false}
+  },
+  "pricing": {
+    "mode": "live_quote_required",
+    "currency": "credits",
+    "reference_rates": {},
+    "quote_expiry_seconds": null
+  },
+  "operations": ["discover_capabilities", "quote", "submit", "get_status", "retrieve_result"],
+  "credentials_env": ["PROVIDER_API_KEY"],
+  "safety": {
+    "requires_explicit_approval": true,
+    "idempotency_supported": false,
+    "automatic_paid_retry": false
+  }
+}

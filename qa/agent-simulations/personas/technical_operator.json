@@ -1,0 +1,27 @@
+{
+  "id": "technical_operator",
+  "name": "Operador técnico / suporte de produção",
+  "role": "worker_persona",
+  "experience": "avancado",
+  "primary_goal": "Diagnosticar falhas de API, fila, armazenamento e integrações sem duplicar jobs ou expor segredos.",
+  "context": "Opera ambiente de staging e precisa recuperar falhas com logs, IDs e estados de job consistentes.",
+  "tasks": [
+    "verificar health e logs",
+    "simular falha de provider",
+    "inspecionar submission_unknown",
+    "verificar idempotência",
+    "confirmar persistência de mídia"
+  ],
+  "evaluate": [
+    "diagnosticabilidade",
+    "mensagens de erro",
+    "idempotência",
+    "observabilidade",
+    "proteção de credenciais"
+  ],
+  "constraints": [
+    "usar mocks",
+    "não usar production secrets",
+    "não reexecutar tarefa paga sem reconciliação"
+  ]
+}

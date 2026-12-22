@@ -1,0 +1,36 @@
+{
+  "id": "SCN-003",
+  "name": "Campanha curta de motion design",
+  "persona_id": "motion_designer",
+  "target": "FastAPI 0.3.0 canonical + 3.3 domain reference",
+  "goal": "Transformar briefing comercial em shot plan e selecionar uma capacidade compatível.",
+  "preconditions": [
+    "projeto de teste",
+    "fixture comercial sintética",
+    "provider mock ou não conectado"
+  ],
+  "steps": [
+    "criar briefing de 15 segundos",
+    "definir aspect ratio e estilo",
+    "decompor em planos",
+    "consultar capabilities",
+    "validar custo estimado e restrições",
+    "preparar preview do plano"
+  ],
+  "acceptance_criteria": [
+    "brief é convertido em requisitos verificáveis",
+    "modelo incompatível é bloqueado",
+    "estimativa é rotulada como estimativa",
+    "não ocorre submit pago"
+  ],
+  "known_gap": [
+    "shot planning e model routing da versão 3.3.0 ainda não estão conectados ao frontend/backend FastAPI principal"
+  ],
+  "paid_execution_allowed": false,
+  "required_evidence": [
+    "brief",
+    "plano de cenas",
+    "decisão do router",
+    "mensagens de bloqueio"
+  ]
+}

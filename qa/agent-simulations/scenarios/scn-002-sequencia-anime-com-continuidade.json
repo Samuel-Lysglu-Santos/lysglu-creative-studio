@@ -1,0 +1,34 @@
+{
+  "id": "SCN-002",
+  "name": "Sequência anime com continuidade",
+  "persona_id": "anime_showrunner",
+  "target": "v3.3 domain reference, then port to FastAPI",
+  "goal": "Validar planejamento, cânone e dependências entre segmentos de uma sequência longa.",
+  "preconditions": [
+    "fixture de cena 3.3.0 disponível",
+    "nenhum provider externo habilitado"
+  ],
+  "steps": [
+    "carregar cena de exemplo",
+    "validar canon manifest",
+    "compilar shot graph",
+    "compilar prompt pack",
+    "planejar sequência para modelo com limite de duração",
+    "revisar handoffs e bloqueios"
+  ],
+  "acceptance_criteria": [
+    "beats narrativos não são cortados arbitrariamente",
+    "segmentos respeitam limites declarados",
+    "handoffs ficam explícitos",
+    "execução multi-segmento não é declarada pronta antes do Sequence Runner"
+  ],
+  "known_gap": [
+    "Sequence Planner existe na referência 3.3.0; Sequence Runner real está pendente e a integração na API FastAPI ainda precisa ser portada"
+  ],
+  "paid_execution_allowed": false,
+  "required_evidence": [
+    "resultado JSON de planner",
+    "logs do teste",
+    "lista de gaps"
+  ]
+}

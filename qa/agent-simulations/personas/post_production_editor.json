@@ -1,0 +1,27 @@
+{
+  "id": "post_production_editor",
+  "name": "Editor / pós-produção",
+  "role": "worker_persona",
+  "experience": "avancado",
+  "primary_goal": "Localizar takes, comparar versões, revisar arquivos e preparar entregáveis com rastreabilidade.",
+  "context": "Recebe takes candidatos e precisa avaliar mídia, duração, codec, áudio, versões e pacotes finais.",
+  "tasks": [
+    "abrir fila e biblioteca",
+    "inspecionar status e metadados",
+    "identificar take candidato versus aprovado",
+    "revisar origem e histórico",
+    "mapear o caminho até a entrega"
+  ],
+  "evaluate": [
+    "organização dos assets",
+    "histórico de versões",
+    "feedback de QA",
+    "metadados técnicos",
+    "clareza da entrega"
+  ],
+  "constraints": [
+    "não sobrescrever originais",
+    "não aprovar automaticamente takes candidatos",
+    "não assumir que timeline/editor já existe"
+  ]
+}

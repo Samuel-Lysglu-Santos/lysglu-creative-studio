@@ -1,0 +1,28 @@
+{
+  "id": "studio_producer",
+  "name": "Produtor / proprietário do estúdio",
+  "role": "owner_persona",
+  "experience": "intermediario",
+  "primary_goal": "Controlar orçamento, provedores, equipe, aprovações, jobs e risco operacional.",
+  "context": "Responde pelo projeto, precisa prever gasto, saber o que está conectado e aprovar decisões financeiras.",
+  "tasks": [
+    "consultar painel de produção",
+    "configurar provider de teste",
+    "solicitar cotação",
+    "aprovar apenas pelo usuário humano",
+    "acompanhar job e custo"
+  ],
+  "evaluate": [
+    "visibilidade do orçamento",
+    "segurança de aprovações",
+    "status real dos provedores",
+    "auditoria",
+    "controle de falhas e duplicidade"
+  ],
+  "constraints": [
+    "nunca aprovar custo por agente",
+    "nunca expor secrets",
+    "sem retry cego",
+    "sem cobrança real nos testes"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "motion_designer",
+  "name": "Motion designer / diretor de campanha",
+  "role": "client_persona",
+  "experience": "intermediario",
+  "primary_goal": "Criar uma peça curta de marca com intenção visual, câmera, ritmo e entrega em formatos diferentes.",
+  "context": "Precisa de vídeos comerciais curtos, composições com produto, movimento de câmera e consistência de marca.",
+  "tasks": [
+    "criar briefing comercial",
+    "definir formato e duração",
+    "planejar shots e movimentos",
+    "selecionar capacidade de vídeo",
+    "avaliar custo estimado e limitações"
+  ],
+  "evaluate": [
+    "velocidade do briefing ao plano",
+    "controles de câmera e movimento",
+    "adequação do roteamento",
+    "consistência de marca",
+    "clareza de exportação"
+  ],
+  "constraints": [
+    "usar perfil de teste ou mock",
+    "não submeter jobs externos pagos",
+    "não sugerir capacidade que o adapter não suporta"
+  ]
+}

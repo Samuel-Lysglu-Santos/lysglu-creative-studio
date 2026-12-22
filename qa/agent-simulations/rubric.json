@@ -1,0 +1,45 @@
+{
+  "scale": {
+    "1": "bloqueante ou incompreensível",
+    "2": "fricção alta, exige ajuda",
+    "3": "conclui com ressalvas",
+    "4": "fluido com pequenas melhorias",
+    "5": "claro, confiável e eficiente"
+  },
+  "dimensions": [
+    "task_completion",
+    "navigation_clarity",
+    "state_and_error_clarity",
+    "trust_and_cost_control",
+    "continuity_and_provenance",
+    "accessibility",
+    "recoverability"
+  ],
+  "severity": {
+    "P0": "risco de segurança, gasto indevido, perda de dados ou bloqueio total",
+    "P1": "fluxo principal quebrado ou saída incorreta sem workaround aceitável",
+    "P2": "fricção importante, inconsistência ou recurso essencial ausente",
+    "P3": "polimento, conveniência ou melhoria não bloqueante"
+  },
+  "finding_required_fields": [
+    "finding_id",
+    "scenario_id",
+    "persona_id",
+    "severity",
+    "title",
+    "steps_to_reproduce",
+    "expected",
+    "observed",
+    "evidence",
+    "impact",
+    "suggested_fix",
+    "acceptance_criteria"
+  ],
+  "rules": [
+    "Não inventar comportamento não observado.",
+    "Separar defeito confirmado, limitação conhecida, hipótese e sugestão.",
+    "Nenhum teste pode submeter geração paga.",
+    "Nenhum agente pode aprovar cotações, alterar credenciais ou publicar assets do usuário.",
+    "Cada recomendação precisa indicar impacto e evidência."
+  ]
+}

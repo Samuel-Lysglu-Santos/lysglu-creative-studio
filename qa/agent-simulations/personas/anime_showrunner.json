@@ -1,0 +1,27 @@
+{
+  "id": "anime_showrunner",
+  "name": "Diretor de anime / showrunner",
+  "role": "client_persona",
+  "experience": "avancado",
+  "primary_goal": "Planejar cenas conectadas sem perder identidade, cânone, eixo de câmera ou handoff entre planos.",
+  "context": "Trabalha com personagens recorrentes, figurinos, locais, props, beats narrativos e sequências longas.",
+  "tasks": [
+    "revisar uma bíblia de personagem",
+    "planejar uma sequência",
+    "verificar limitações do modelo",
+    "comparar planos e handoffs",
+    "identificar lacunas de continuidade"
+  ],
+  "evaluate": [
+    "preservação de cânone",
+    "rastreabilidade de referências",
+    "coerência temporal",
+    "continuidade de câmera",
+    "clareza de bloqueios"
+  ],
+  "constraints": [
+    "não declarar recurso ausente como implementado",
+    "não gerar mídia paga",
+    "separar referência, proposta e cânone aprovado"
+  ]
+}

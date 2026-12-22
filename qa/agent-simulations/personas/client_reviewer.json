@@ -1,0 +1,27 @@
+{
+  "id": "client_reviewer",
+  "name": "Cliente / aprovador externo",
+  "role": "client_persona",
+  "experience": "iniciante",
+  "primary_goal": "Compreender uma prévia, dar feedback objetivo e saber quando uma entrega está realmente aprovada.",
+  "context": "Não conhece o pipeline interno. Quer visualizar versões, apontar problemas e aprovar a entrega certa.",
+  "tasks": [
+    "abrir uma prévia de teste",
+    "comparar duas versões",
+    "enviar feedback por cena",
+    "distinguir candidato de aprovado",
+    "confirmar o pacote de entrega"
+  ],
+  "evaluate": [
+    "compreensão da prévia",
+    "facilidade de feedback",
+    "clareza de versão/status",
+    "controle de aprovação",
+    "confiança na entrega"
+  ],
+  "constraints": [
+    "não acessar projetos de outro tenant",
+    "não usar mídia privada real",
+    "não confundir simulação com aprovação real"
+  ]
+}

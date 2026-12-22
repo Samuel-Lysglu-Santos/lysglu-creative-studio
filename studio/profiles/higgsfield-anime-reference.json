@@ -1,0 +1,23 @@
+{
+  "profile_name": "Higgsfield Anime Studio (public reference)",
+  "profile_type": "reference_only",
+  "verified_at": "2026-12-19",
+  "source_urls": [
+    "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-anime-studio",
+    "https://higgsfield.ai/blog/meet-higgsfield-anime-studio"
+  ],
+  "model_id": "animation_studio_video",
+  "output_type": "video",
+  "duration_seconds": {"min": 3, "max": 45},
+  "aspect_ratios": ["16:9", "9:16", "1:1", "4:3", "3:4", "21:9"],
+  "resolutions": {
+    "480p": {"credits_per_second": 1.0},
+    "1080p": {"credits_per_second": 2.5}
+  },
+  "fps_options": [8, 12, 16, 24],
+  "batch_max": 4,
+  "reference_images_max": 10,
+  "audio": {"native_audio_supported": true, "dialogue_languages": ["English", "Japanese"]},
+  "pricing_note": "Publicly documented reference rates only. The Higgsfield quote tool returned 45 credits for the approved 45-second 480p Scene 001 in this conversation. Always obtain a live quote before any actual submission.",
+  "not_a_provider_adapter": true
+}

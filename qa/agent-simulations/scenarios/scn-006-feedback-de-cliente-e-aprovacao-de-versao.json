@@ -1,0 +1,34 @@
+{
+  "id": "SCN-006",
+  "name": "Feedback de cliente e aprovação de versão",
+  "persona_id": "client_reviewer",
+  "target": "future collaboration/review workflow",
+  "goal": "Avaliar como um cliente externo revisa uma versão sem ter acesso ao workspace interno.",
+  "preconditions": [
+    "projeto de teste",
+    "duas versões sintéticas",
+    "tenant separado"
+  ],
+  "steps": [
+    "abrir visualização de prévia",
+    "comparar versões",
+    "registrar feedback por cena",
+    "consultar estado de aprovação",
+    "tentar abrir recurso de outro tenant"
+  ],
+  "acceptance_criteria": [
+    "feedback aponta para uma versão imutável",
+    "candidato e aprovado são distinguíveis",
+    "acesso cruzado é negado",
+    "cliente não consegue aprovar gasto de provider"
+  ],
+  "known_gap": [
+    "portal de cliente, comentários por frame e permissões externas ainda não existem na base principal"
+  ],
+  "paid_execution_allowed": false,
+  "required_evidence": [
+    "fluxo observado",
+    "resultado de acesso cruzado",
+    "lista de estados ausentes"
+  ]
+}

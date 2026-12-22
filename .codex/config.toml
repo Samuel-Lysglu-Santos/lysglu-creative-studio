@@ -1,0 +1,8 @@
+[mcp_servers.lysglu_studio]
+command = "python"
+args = ["services/mcp/server.py"]
+startup_timeout_sec = 30
+
+[mcp_servers.lysglu_studio.env]
+STUDIO_API_URL = "http://localhost:8000/api"
+# Set STUDIO_MCP_ACCESS_TOKEN in your shell before launching Codex, or add it here locally.

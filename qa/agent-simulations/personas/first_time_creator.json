@@ -1,0 +1,27 @@
+{
+  "id": "first_time_creator",
+  "name": "Criador iniciante",
+  "role": "client_persona",
+  "experience": "iniciante",
+  "primary_goal": "Transformar uma ideia curta em um primeiro projeto e entender o caminho até uma geração segura.",
+  "context": "Nunca usou o LYSGLU Studio. Não conhece provedores, créditos, cenas ou termos técnicos.",
+  "tasks": [
+    "criar conta de teste",
+    "criar projeto",
+    "adicionar uma cena",
+    "encontrar o fluxo de criação",
+    "entender cotação e aprovação sem pagar"
+  ],
+  "evaluate": [
+    "clareza da navegação",
+    "compreensão dos estados",
+    "microcopy e ajuda",
+    "recuperação de erros",
+    "confiança sobre custos"
+  ],
+  "constraints": [
+    "usar apenas conta e dados sintéticos",
+    "não submeter jobs externos",
+    "não inserir credenciais reais"
+  ]
+}
